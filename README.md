@@ -7,7 +7,7 @@ Wayland-Terminal mit abgestimmter Schrift, Farben und Zsh.
 [Installation und Updates](https://arch-dotfiles.readthedocs.io/en/latest/arch-package/)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/MichaelWeissDEV/dotfiles/main/install.sh | bash -s -- foot
+curl -fsSL https://raw.githubusercontent.com/Akademie-Olympia/aco-dotfiles/main/install.sh | bash -s -- foot
 ```
 
 Paket: `arch-dotfiles-foot`. Persönliche Einstellungen: `~/.config/foot/foot.ini`.
@@ -21,6 +21,6 @@ Schrift, Farben und Terminalverhalten stehen in `~/.config/foot/foot.ini`. Nach 
 
 Eigene Änderungen in der aktivierten Benutzerkopie bleiben bei der Synchronisierung erhalten; neue abweichende Vorgaben erscheinen als `.pacnew`. Siehe [Update und Wiederherstellung](https://arch-dotfiles.readthedocs.io/en/latest/verification/).
 
-[![Package safety](https://github.com/MichaelWeissDEV/foot-config/actions/workflows/package.yml/badge.svg)](https://github.com/MichaelWeissDEV/foot-config/actions/workflows/package.yml)
+[![Package safety](https://github.com/Akademie-Olympia/aco-foot/actions/workflows/package.yml/badge.svg)](https://github.com/Akademie-Olympia/aco-foot/actions/workflows/package.yml)
 
 [MIT-Lizenz](LICENSE).
