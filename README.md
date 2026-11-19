@@ -1,26 +1,28 @@
 # Foot configuration
 
-Wayland-Terminal mit abgestimmter Schrift, Farben und Zsh.
+Fast Wayland terminal with matching font, colours and Zsh.
 
-**[Dokumentation](https://aco-arch-dotfiles.readthedocs.io/en/latest/components/#foot)** ·
-[Terminal-Anleitung](https://aco-arch-dotfiles.readthedocs.io/en/latest/terminals/) ·
-[Installation und Updates](https://aco-arch-dotfiles.readthedocs.io/en/latest/arch-package/)
+**[Documentation](https://aco-docs.readthedocs.io/en/latest/foot/)** ·
+[Guide](https://aco-docs.readthedocs.io/en/latest/foot/guide/) ·
+[Design & dependencies](https://aco-docs.readthedocs.io/en/latest/foot/design/) ·
+[Installation and updates](https://aco-arch-dotfiles.readthedocs.io/en/latest/arch-package/)
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/Akademie-Olympia/aco-arch-dotfiles/main/install.sh | bash -s -- foot
 ```
 
-Paket: `aco-arch-dotfiles-foot`. Persönliche Einstellungen: `~/.config/foot/foot.ini`.
-Dieses eigenständige Repository enthält die Entwicklungsquellen und das Rezept
-unter `packaging/arch/PKGBUILD`. Auf `main` pushen; nach erfolgreichem Registry-Build
-mit `sudo pacman -Syu` aktualisieren. Details und lokale Builds: [PACKAGING.md](PACKAGING.md).
+Package: `aco-arch-dotfiles-foot`. This standalone repository holds the development sources and the package recipe in
+`packaging/arch/PKGBUILD`. The documentation of this component lives in the shared
+[aco-docs](https://github.com/Akademie-Olympia/aco-docs) repository (one Read the Docs project for all small components).
+Push to `main`; after a successful registry build update with `sudo pacman -Syu`. Details and local builds: [PACKAGING.md](PACKAGING.md).
 
-### Anpassung und Diagnose
+### Customisation
 
-Schrift, Farben und Terminalverhalten stehen in `~/.config/foot/foot.ini`. Nach Änderungen ein neues Terminal starten. Die verfügbaren Optionen beschreibt `man foot.ini`.
+Font, colours and terminal behaviour live in `~/.config/foot/foot.ini`. Open a new terminal after changes; `man foot.ini` lists every option.
 
-Eigene Änderungen in der aktivierten Benutzerkopie bleiben bei der Synchronisierung erhalten; neue abweichende Vorgaben erscheinen als `.pacnew`. Siehe [Update und Wiederherstellung](https://aco-arch-dotfiles.readthedocs.io/en/latest/verification/).
+Your own changes in the activated user copy survive synchronisation; new differing defaults appear as `.pacnew`.
+See [update and recovery](https://aco-arch-dotfiles.readthedocs.io/en/latest/verification/).
 
 [![Package safety](https://github.com/Akademie-Olympia/aco-foot/actions/workflows/package.yml/badge.svg)](https://github.com/Akademie-Olympia/aco-foot/actions/workflows/package.yml)
 
-[MIT-Lizenz](LICENSE).
+[MIT licence](LICENSE).
